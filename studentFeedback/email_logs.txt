@@ -1,0 +1,1047 @@
+
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear rithika ,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101) - Semester 1
+- Data Structures (CS201) - Semester 2
+- Database Systems (CS202) - Semester 2
+- Web Development (CS301) - Semester 3
+- Software Engineering (CS401) - Semester 4
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-13 06:47:36
+
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear rithika ,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101) - Semester 1
+- Data Structures (CS201) - Semester 2
+- Database Systems (CS202) - Semester 2
+- Web Development (CS301) - Semester 3
+- Software Engineering (CS401) - Semester 4
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-13 06:58:06
+
+
+=== EMAIL SENT ===
+To: xig1pallavi.p@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear Pallavi P,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101) - Semester 1
+- Database Systems (CS202) - Semester 2
+- Data Structures (CS201) - Semester 2
+- Web Development (CS301) - Semester 3
+- Software Engineering (CS401) - Semester 4
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-13 06:58:06
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear rithika ,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-13 07:35:28
+
+=== EMAIL SENT ===
+To: xig1pallavi.p@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear Pallavi P,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-13 07:36:13
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear rithika ,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-13 07:51:04
+
+
+=== EMAIL FAILED ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear rithika ,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101) - Semester 1
+- Database Systems (CS202) - Semester 2
+- Data Structures (CS201) - Semester 2
+- Web Development (CS301) - Semester 3
+- Software Engineering (CS401) - Semester 4
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-23 09:47:57
+Status: FAILED - Check PHP mail configuration
+
+
+=== EMAIL FAILED ===
+To: subiebshiba247@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear subin,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101) - Semester 1
+- Data Structures (CS201) - Semester 2
+- Database Systems (CS202) - Semester 2
+- Web Development (CS301) - Semester 3
+- Software Engineering (CS401) - Semester 4
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-23 09:47:58
+Status: FAILED - Check PHP mail configuration
+
+
+=== EMAIL FAILED ===
+To: xig1pallavi.p@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear Pallavi P,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101) - Semester 1
+- Database Systems (CS202) - Semester 2
+- Data Structures (CS201) - Semester 2
+- Web Development (CS301) - Semester 3
+- Software Engineering (CS401) - Semester 4
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-23 09:47:59
+Status: FAILED - Check PHP mail configuration
+
+=== EMAIL SENT ===
+To: subiebshiba247@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear subin,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:48:12
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear rithika ,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:49:13
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear rithika ,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:49:16
+
+=== EMAIL SENT ===
+To: xig1pallavi.p@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear Pallavi P,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:49:32
+
+=== EMAIL SENT ===
+To: xig1pallavi.p@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear Pallavi P,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:50:02
+
+=== EMAIL SENT ===
+To: xig1pallavi.p@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear Pallavi P,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:50:03
+
+=== EMAIL SENT ===
+To: xig1pallavi.p@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear Pallavi P,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:50:03
+
+=== EMAIL SENT ===
+To: xig1pallavi.p@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear Pallavi P,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:50:03
+
+=== EMAIL SENT ===
+To: xig1pallavi.p@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear Pallavi P,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:50:04
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear rithika ,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:50:05
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear rithika ,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:50:05
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear rithika ,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:50:06
+
+=== EMAIL SENT ===
+To: subiebshiba247@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear subin,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:50:08
+
+
+=== EMAIL FAILED ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear rithika ,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101) - Semester 1
+- Data Structures (CS201) - Semester 2
+- Database Systems (CS202) - Semester 2
+- Web Development (CS301) - Semester 3
+- Software Engineering (CS401) - Semester 4
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-23 09:50:20
+Status: FAILED - Check PHP mail configuration
+
+
+=== EMAIL FAILED ===
+To: subiebshiba247@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear subin,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101) - Semester 1
+- Database Systems (CS202) - Semester 2
+- Data Structures (CS201) - Semester 2
+- Web Development (CS301) - Semester 3
+- Software Engineering (CS401) - Semester 4
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-23 09:50:21
+Status: FAILED - Check PHP mail configuration
+
+
+=== EMAIL FAILED ===
+To: xig1pallavi.p@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear Pallavi P,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101) - Semester 1
+- Data Structures (CS201) - Semester 2
+- Database Systems (CS202) - Semester 2
+- Web Development (CS301) - Semester 3
+- Software Engineering (CS401) - Semester 4
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-23 09:50:23
+Status: FAILED - Check PHP mail configuration
+
+=== EMAIL SENT ===
+To: subiebshiba247@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear subin,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:50:39
+
+=== EMAIL SENT ===
+To: subiebshiba247@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear subin,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:56:50
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear rithika ,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:56:51
+
+=== EMAIL SENT ===
+To: xig1pallavi.p@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear Pallavi P,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:56:53
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear rithika ,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:56:54
+
+=== EMAIL SENT ===
+To: subiebshiba247@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear subin,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:56:56
+
+=== EMAIL SENT ===
+To: subiebshiba247@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear subin,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 09:58:54
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear rithika ,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 10:09:59
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear rithika ,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 10:10:00
+
+
+=== EMAIL FAILED ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear rithika ,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101) - Semester 1
+- Data Structures (CS201) - Semester 2
+- Database Systems (CS202) - Semester 2
+- Web Development (CS301) - Semester 3
+- Software Engineering (CS401) - Semester 4
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-23 10:10:03
+Status: FAILED - Check PHP mail configuration
+
+
+=== EMAIL FAILED ===
+To: subiebshiba247@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear subin,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101) - Semester 1
+- Database Systems (CS202) - Semester 2
+- Data Structures (CS201) - Semester 2
+- Web Development (CS301) - Semester 3
+- Software Engineering (CS401) - Semester 4
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-23 10:10:04
+Status: FAILED - Check PHP mail configuration
+
+
+=== EMAIL FAILED ===
+To: xig1pallavi.p@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear Pallavi P,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101) - Semester 1
+- Data Structures (CS201) - Semester 2
+- Database Systems (CS202) - Semester 2
+- Web Development (CS301) - Semester 3
+- Software Engineering (CS401) - Semester 4
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-23 10:10:06
+Status: FAILED - Check PHP mail configuration
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear rithika ,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 10:10:35
+
+=== EMAIL SENT ===
+To: xig1pallavi.p@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear Pallavi P,
+
+You have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101)
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-23 10:10:38
+
+=== EMAIL SENT ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Submit Your Course Feedback
+Message:
+Dear Rithika,
+
+You have NOT submitted feedback for the following courses:
+
+- Data Structures (CS201)
+- Web Development (CS301)
+- Database Systems (CS202)
+- Software Engineering (CS401)
+
+Please login and submit your feedback immediately:
+http://localhost:8000/login_student.php
+
+This is MANDATORY.
+
+Thank you,
+Admin
+Time: 2026-03-24 05:36:18
+
+
+=== EMAIL FAILED ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear Rithika,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Introduction to Programming (CS101) - Semester 1
+- Data Structures (CS201) - Semester 2
+- Database Systems (CS202) - Semester 2
+- Web Development (CS301) - Semester 3
+- Software Engineering (CS401) - Semester 4
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-24 05:36:24
+Status: FAILED - Check PHP mail configuration
+
+
+=== EMAIL FAILED ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear Rithika,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Web Technology (CSE1234) - Semester 6
+- App development (CSE2312) - Semester 6
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-24 06:00:36
+Status: FAILED - Check PHP mail configuration
+
+
+=== EMAIL FAILED ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear Rithika,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Web Technology (CSE1234) - Semester 6
+- App development (CSE2312) - Semester 6
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-24 06:09:57
+Status: FAILED - Check PHP mail configuration
+
+
+=== EMAIL FAILED ===
+To: rithika2k2005@gmail.com
+Subject: ⚠️ URGENT: Pending Course Feedback Required
+Message:
+Dear Rithika,
+
+This is a MANDATORY reminder that you have NOT submitted feedback for the following courses:
+
+- Web Technology (CSE1234) - Semester 6
+- App development (CSE2312) - Semester 6
+
+⚠️ IMPORTANT: Submitting feedback is COMPULSORY for all students.
+Please login immediately and complete your feedback:
+http://localhost:8000/login_student.php
+
+Failure to submit feedback may affect your academic records.
+
+Thank you,
+Student Feedback System
+Time: 2026-03-24 06:10:08
+Status: FAILED - Check PHP mail configuration
